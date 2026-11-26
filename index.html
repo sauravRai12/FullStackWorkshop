@@ -2,132 +2,116 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <!-- EXERCISE 10 -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Learning resource platform</title>
-  <!-- <link rel="stylesheet" href="style.css"> -->
+  <title>ParikshyaAdda</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header class="site-header">
     <nav>
-
-      <a href="#" class="logo">Saurav <span>Rai</span></a>
-
+      <a href="#" class="logo">Parikshya<span>Adda</span></a>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#teaching">Resources</a></li>
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#lessons">Lessons</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-
     <div class="content">
-
       <section class="hero">
         <div class="hero-text">
-          <p class="eyebrow">Full stack / Kathmandu</p>
-          <h1>Saurav Rai</h1>
-          <p>Students require resources to enhance their skills and to finish their resources on time.This website assists students to complete their work and improve their overall skills</p>
-          <a href="#work" class="button">Selected work</a>
+          <h1>ParikshyaAdda</h1>
+          <p>Revise smarter before your exams. Find subject guides,formula
+             sheets and revision lessons in one place so you spend your
+             time studying instead of searching</p>
+          <a href="#subjects" class="button">Browse subjects</a>
         </div>
       </section>
 
-      <section class="gallery-section" id="work">
-        <h2>Selected work</h2>
-
+      <section class="gallery-section" id="subjects">
+        <h2>Subjects</h2>
         <div class="gallery">
-
           <article class="card feature">
-            <img src="images/card-1.svg" alt="">
+            <img src="images/mathematics.jpg" alt="for mathematics">
             <div class="card-body">
-              <p class="card-meta"><span>01</span>PHP / MySQL</p>
-              <h3>Marks Ledger</h3>
-              <p>A gradebook that replaced fourteen spreadsheets. Handles
-                 four modules, six assessment points, and one very
-                 opinionated export format.</p>
-              <a href="#" class="card-link">Read more</a>
+              <p class="card-meta"><span>1:</span>Algebra,derivative and statistics</p>
+              <h3>Mathematics</h3>
+              <p> Explained with formula sheets and worked examples for every chapter.Start here if you are
+                 not sure where to begin</p>
+          
             </div>
           </article>
 
           <article class="card">
-            <img src="images/card-2.svg" alt="">
+            <img src="images/science.jpg" alt="for science">
             <div class="card-body">
-              <p class="card-meta"><span>02</span>JavaScript</p>
-              <h3>Route 27</h3>
-              <p>Bus timings for the route I actually take.</p>
-              <a href="#" class="card-link">Read more</a>
+              <p class="card-meta"><span>2:</span>Physics,chemistry and biology</p>
+              <h3>Science</h3>
+              <p>Short summaries,diagrams and key definitions for quick
+                 revision</p>
             </div>
           </article>
 
           <article class="card">
-            <img src="images/card-3.svg" alt="">
+            <img src="images/english.jpg" alt="for english">
             <div class="card-body">
-              <p class="card-meta"><span>03</span>PHP</p>
-              <h3>Load Shedding</h3>
-              <p>Area schedules, searchable, with no adverts on it.</p>
-              <a href="#" class="card-link">Read more</a>
+              <p class="card-meta"><span>3:</span>Reading and writing</p>
+              <h3>English</h3>
+              <p>Grammar rules,essay structures and sample answers to
+                 practise with</p>
             </div>
           </article>
 
           <article class="card">
-            <img src="images/card-4.svg" alt="">
+            <img src="images/computer.jpg" alt="for programming">
             <div class="card-body">
-              <p class="card-meta"><span>04</span>CSS</p>
-              <h3>Type Tester</h3>
-              <p>Devanagari and Latin side by side, at real sizes.</p>
-              <a href="#" class="card-link">Read more</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/card-5.svg" alt="">
-            <div class="card-body">
-              <p class="card-meta"><span>05</span>JavaScript</p>
-              <h3>Momo Index</h3>
-              <p>Every momo place near the college, ranked properly.</p>
-              <a href="#" class="card-link">Read more</a>
+              <p class="card-meta"><span>4</span>Programming and Cyber security</p>
+              <h3>Computer</h3>
+              <p>Core concepts,short code examples and practice questions
+                 on programming and the web</p>
             </div>
           </article>
 
         </div>
       </section>
 
+      <section id="lessons">
+        <h2>Video and Audio Lessons</h2>
+        <article>
+          <h3>Video Lesson:Html revision</h3>
+          <figure>
+            <video controls>
+              <source src="video/revision_lesson.mp4" type="video/mp4">
+            </video>
+            <figcaption>A short lesson on html</figcaption>
+          </figure>
+          <p>This lesson recalls the basic of html code and revise you for your exam</p>
+        </article>
+
+        <article>
+          <h3>Audio recap:Revision summary</h3>
+          <audio controls>
+            <source src="audio/revision_recap.mp3" type="audio/mpeg">
+          </audio>
+          <p>A four minute spoken summary of the html quick crash course</p>
+        </article>
+      </section>
     </div>
-
-    <aside id="about">
-      <h2>About</h2>
-
-      <figure>
-        <img src="images/profile.svg" alt="Abstract portrait mark">
-        <figcaption>Sarayu Gautam, Kathmandu.</figcaption>
-      </figure>
-
-      <p>I teach full stack web development at Herald College Kathmandu
-         and build things in PHP and JavaScript the rest of the time.</p>
-
-      <h3 id="teaching">Teaching</h3>
-      <dl class="meta-list">
-        <dt>Module</dt>
-        <dd>5CS045 Full Stack Web Development</dd>
-        <dt>Prerequisite</dt>
-        <dd>Internet Software Architecture</dd>
-        <dt>Term</dt>
-        <dd>Twelve weeks, one project</dd>
-      </dl>
+    <aside>
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="#subjects">All subjects</a></li>
+        <li><a href="#lessons">Video and audio lessons</a></li>
+      </ul>
     </aside>
-
   </main>
 
   <footer id="contact">
-    <p>Herald College Kathmandu</p>
-    <p class="footer-mail"><a href="#">sarayu@example.com</a></p>
+    <p>Naxal, Kathmandu</p>
+    <p class="footer-mail"><a href="mailto:hello@parikshyaadda.example">sauravrai@example.com</a></p>
     <small>Built for 5CS045 Full Stack Web Development, Week 1.</small>
   </footer>
-
 </body>
 </html>
